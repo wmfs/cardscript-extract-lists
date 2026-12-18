@@ -9,7 +9,7 @@
   ],
   "main": "./lib/index.js",
   "dependencies": {
-    "@wmfs/cardscript-schema": "1.48.0",
+    "@wmfs/cardscript-schema": "1.50.0",
     "dottie": "2.0.7"
   },
   "devDependencies": {
