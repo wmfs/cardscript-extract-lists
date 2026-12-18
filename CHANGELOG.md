@@ -1,3 +1,18 @@
+## [1.27.0](https://github.com/wmfs/cardscript-extract-lists/compare/v1.26.0...v1.27.0) (2026-12-18)
+
+### Build system dependencies :hammer:
+
+* **deps-dev:** update [@wmfs](https://github.com/wmfs) packages ([#328](https://github.com/wmfs/cardscript-extract-lists/issues/328)) ([6b4222a](https://github.com/wmfs/cardscript-extract-lists/commit/6b4222a56b47450a4629de2b9a9c85eae0ac8582))
+* **deps-dev:** update dependency cz-conventional-changelog to v6 ([#329](https://github.com/wmfs/cardscript-extract-lists/issues/329)) ([dfe0bb1](https://github.com/wmfs/cardscript-extract-lists/commit/dfe0bb150f758019a07de7adc25c185f08601864))
+* **deps-dev:** update dependency semantic-release to v26 ([#330](https://github.com/wmfs/cardscript-extract-lists/issues/330)) ([1733409](https://github.com/wmfs/cardscript-extract-lists/commit/1733409c9bf56b8c07e524921673534bd6b33d2a))
+* **deps-dev:** update devdependencies (non-major) ([#331](https://github.com/wmfs/cardscript-extract-lists/issues/331)) ([fae854f](https://github.com/wmfs/cardscript-extract-lists/commit/fae854feba7df5770fb0f6e70fbc830d69435bcb))
+* **deps:** update dependency @wmfs/cardscript-schema to v1.48.0 ([#332](https://github.com/wmfs/cardscript-extract-lists/issues/332)) ([7505bf7](https://github.com/wmfs/cardscript-extract-lists/commit/7505bf76dc921ca3908aa7df4ef47c108fa84d8c))
+
+### CICD Configuration Changes :construction_worker:
+
+* add tymly-ci commit check [sc-34622] ([2c74ab4](https://github.com/wmfs/cardscript-extract-lists/commit/2c74ab4b31d04e567583aab0c5e115a653577207))
+* use wmfs/tymly-ci@1 [sc-34622] ([#327](https://github.com/wmfs/cardscript-extract-lists/issues/327)) ([62c5dbc](https://github.com/wmfs/cardscript-extract-lists/commit/62c5dbc77766f5ff765eeafc66a70fbf8f0d9bf4))
+
 ## [1.26.0](https://github.com/wmfs/cardscript-extract-lists/compare/v1.25.0...v1.26.0) (2026-11-02)
 
 ### Build system dependencies :hammer:
