@@ -1,3 +1,9 @@
+## [1.28.0](https://github.com/wmfs/cardscript-extract-lists/compare/v1.27.0...v1.28.0) (2026-12-21)
+
+### Build system dependencies :hammer:
+
+* **deps:** update dependency @wmfs/cardscript-schema to v1.50.0 ([#333](https://github.com/wmfs/cardscript-extract-lists/issues/333)) ([c2b48fc](https://github.com/wmfs/cardscript-extract-lists/commit/c2b48fc17afa979a4b98dc36f895007a944f6b1d))
+
 ## [1.27.0](https://github.com/wmfs/cardscript-extract-lists/compare/v1.26.0...v1.27.0) (2026-12-18)
 
 ### Build system dependencies :hammer:
