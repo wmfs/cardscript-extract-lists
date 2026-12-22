@@ -1,3 +1,13 @@
+## [1.29.0](https://github.com/wmfs/cardscript-extract-lists/compare/v1.28.0...v1.29.0) (2026-12-22)
+
+### New Feature(s) :rocket:
+
+* [sc-35263] Retire Input.ApiLookup: lookups with independent inputs and Action.ApiLookup ([#335](https://github.com/wmfs/cardscript-extract-lists/issues/335)) ([14ef90c](https://github.com/wmfs/cardscript-extract-lists/commit/14ef90c03fc75028c65b80c22bc6ca9f5916334c))
+
+### Build system dependencies :hammer:
+
+* **deps-dev:** update [@wmfs](https://github.com/wmfs) packages ([#334](https://github.com/wmfs/cardscript-extract-lists/issues/334)) ([3bd9462](https://github.com/wmfs/cardscript-extract-lists/commit/3bd9462658a430f757150c008df79a88af17f6c1))
+
 ## [1.28.0](https://github.com/wmfs/cardscript-extract-lists/compare/v1.27.0...v1.28.0) (2026-12-21)
 
 ### Build system dependencies :hammer:
