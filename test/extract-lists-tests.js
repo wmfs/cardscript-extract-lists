@@ -460,4 +460,39 @@ describe('Run some Cardscript list-extracting tests', function () {
       ]
     })
   })
+  it('should keep the hint and divider of a choice (sc-34906)', function () {
+    const { contact } = extractLists({
+      body: [{
+        type: 'Input.ChoiceSet',
+        id: 'contact',
+        choices: [
+          { title: 'Email', value: 'EMAIL', subtitle: 'We reply in 2 days' },
+          { title: 'No contact', value: 'NO', divider: 'or' }
+        ]
+      }]
+    })
+    expect(contact).to.eql([
+      { text: 'Email', label: 'Email', value: 'EMAIL', subtitle: 'We reply in 2 days' },
+      { text: 'No contact', label: 'No contact', value: 'NO', divider: 'or' }
+    ])
+  })
+
+  it('should know the title of "None of these", without listing it as a choice (sc-34906)', function () {
+    const choices = [{ title: 'Cat', value: 'CAT' }]
+    const lists = extractLists({
+      body: [
+        { type: 'Input.ChoiceSet', id: 'pets', isMultiSelect: true, noneOption: true, choices },
+        { type: 'Input.ChoiceSet', id: 'own', isMultiSelect: true, noneOption: { title: 'N/A', value: 'NA' }, choices },
+        { type: 'Input.ChoiceSet', id: 'path', isMultiSelect: true, noneOption: true, choicesPath: 'data.pets' },
+        { type: 'Input.ChoiceSet', id: 'single', noneOption: true, choices }
+      ]
+    })
+    expect(lists.$simpleTitleMaps).to.eql({
+      pets: { CAT: 'Cat', NONE: 'None of these' },
+      own: { CAT: 'Cat', NA: 'N/A' },
+      path: { NONE: 'None of these' },
+      single: { CAT: 'Cat' }
+    })
+    expect(lists.pets.map(c => c.value)).to.eql(['CAT'])
+  })
 })
