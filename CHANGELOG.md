@@ -1,3 +1,14 @@
+## [1.30.0](https://github.com/wmfs/cardscript-extract-lists/compare/v1.29.0...v1.30.0) (2026-12-30)
+
+### New Feature(s) :rocket:
+
+* [sc-34906] Include choice hints, dividers and None of these in lists ([#338](https://github.com/wmfs/cardscript-extract-lists/issues/338)) ([c5cf99a](https://github.com/wmfs/cardscript-extract-lists/commit/c5cf99ac3fe2c6ee09aa59c04006c3f534772744))
+
+### Build system dependencies :hammer:
+
+* **deps-dev:** update [@wmfs](https://github.com/wmfs) packages ([#336](https://github.com/wmfs/cardscript-extract-lists/issues/336)) ([937d6e6](https://github.com/wmfs/cardscript-extract-lists/commit/937d6e68a4107dfc4222508f11c2ed30b9ed6a70))
+* **deps-dev:** update dependency semantic-release to v26.0.3 ([#337](https://github.com/wmfs/cardscript-extract-lists/issues/337)) ([3ce0141](https://github.com/wmfs/cardscript-extract-lists/commit/3ce0141ddb923eda742251f36ab7380a0fb7b3be))
+
 ## [1.29.0](https://github.com/wmfs/cardscript-extract-lists/compare/v1.28.0...v1.29.0) (2026-12-22)
 
 ### New Feature(s) :rocket:
